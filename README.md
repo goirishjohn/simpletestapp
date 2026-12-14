@@ -1,6 +1,6 @@
 # Juniper Supply demo
 
-## [⬇ Download Juniper.zip](https://github.com/drdeemangi/simpletestapp/raw/refs/heads/main/Juniper.zip)
+## [⬇ Download Juniper.zip](https://github.com/goirishjohn/simpletestapp/raw/refs/heads/main/Juniper.zip)
 
 Click the download link above on a Windows PC or Mac. **That’s the only download you need.** No account, installation or setup. Once downloaded, the demo works without internet.
 
@@ -37,7 +37,7 @@ Your computer might show **Start Juniper.html**. That’s the same file. When yo
 
 This is a practice store. Use only fictional information and your own trusted examples. The order exposure is a simulation. No purchases or payments are made.
 
-[Read the presenter guide](receipt-demo/PRESENT.md) · [Download the full presenter package](https://github.com/drdeemangi/simpletestapp/raw/refs/heads/main/receipt-demo.zip) · [Test results](receipt-demo/EVIDENCE.md) · [Developer notes](receipt-demo/README.md)
+[Read the presenter guide](receipt-demo/PRESENT.md) · [Download the full presenter package](https://github.com/goirishjohn/simpletestapp/raw/refs/heads/main/receipt-demo.zip) · [Test results](receipt-demo/EVIDENCE.md) · [Developer notes](receipt-demo/README.md)
 
 ## Optional · Make your own copy with an AI agent
 
